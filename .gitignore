@@ -1,0 +1,80 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+*.so
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+.adk/
+*.db
+
+# =========================
+# Environment & Secrets
+# =========================
+.env
+.env.*
+*.env
+
+# API Keys / Credentials
+credentials.json
+calendar-key.json
+token.pickle
+*.key
+*.pem
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+tmp/
+*.tmp
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Build / Cache
+# =========================
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# =========================
+# Node (if frontend added later)
+# =========================
+node_modules/
+
+# =========================
+# Google Cloud / Deployment
+# =========================
+.gcloud/
+cloudbuild.yaml
+*.json.backup
+
+# =========================
+# Misc
+# =========================
+coverage/
+htmlcov/

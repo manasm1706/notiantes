@@ -1,0 +1,13 @@
+sources:
+  alloydb-noticias-picantes:
+    kind: alloydb-postgres
+    project: noticias-picantes
+    region: us-central1
+    cluster: noticias-picantes-cluster
+    instance: noticias-picantes-instance
+    database: noticias-picantes
+tools:
+  get_user_preferences:
+    kind: postgres-sql
+    source: alloydb-noticias-picantes
+    statement: "SELECT topic, weight FROM preferences WHERE user_id = $1"
